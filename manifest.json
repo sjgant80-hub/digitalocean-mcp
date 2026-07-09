@@ -1,0 +1,7 @@
+{
+  "name": "digitalocean-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for DigitalOcean",
+  "tools": [],
+  "resources": []
+}
